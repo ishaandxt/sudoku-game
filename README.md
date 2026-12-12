@@ -32,6 +32,11 @@ reset the game.
 - Reset, restart, and exit functionality
 - Graphical user interface using Pygame
 
+### Project Demonstration
+
+[Watch the Sudoku Game Demonstration](sudoku-demo.mp4)
+
+
 ## Technologies Used
 
 | Technology | Application |
